@@ -1,4 +1,4 @@
-using CustomMenuMusic.Configuration;
+﻿using CustomMenuMusic.Configuration;
 using CustomMenuMusic.Interfaces;
 using CustomMenuMusic.Util;
 using CustomMenuMusic.Views;
