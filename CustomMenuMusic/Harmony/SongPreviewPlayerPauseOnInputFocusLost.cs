@@ -1,4 +1,4 @@
-using CustomMenuMusic.Configuration;
+﻿using CustomMenuMusic.Configuration;
 using HarmonyLib;
 
 namespace CustomMenuMusic.Harmony
@@ -8,8 +8,8 @@ namespace CustomMenuMusic.Harmony
     {
         public static bool Prefix(XRSystemEventType eventType)
         {
-            // Keep the vanilla preview paused while the custom menu music is active.
-            return eventType != XRSystemEventType.InputFocusAcquired || !PluginConfig.Instance.GrobalActiveSound;
+            // Block only the pause on focus lost while the custom menu music should keep playing.
+            return eventType != XRSystemEventType.InputFocusLost || !PluginConfig.Instance.GrobalActiveSound;
         }
     }
 }
