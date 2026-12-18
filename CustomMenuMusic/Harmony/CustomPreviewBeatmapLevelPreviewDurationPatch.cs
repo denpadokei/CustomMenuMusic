@@ -13,7 +13,7 @@ namespace CustomMenuMusic.Harmony
         new Type[] {
             typeof(int), typeof(bool), typeof(string), typeof(string), typeof(string), typeof(string),
             typeof(string[]), typeof(string[]), typeof(float), typeof(float), typeof(float),
-            typeof(float), typeof(float), typeof(float), typeof(PlayerSensitivityFlag), typeof(IPreviewMediaData), typeof(Dictionary<(BeatmapCharacteristicSO, BeatmapDifficulty), BeatmapBasicData>) })]
+            typeof(float), typeof(float), typeof(float), typeof(PlayerSensitivityFlag), typeof(IPreviewMediaData), typeof(Dictionary<(GameplayType, BeatmapCharacteristic, BeatmapDifficulty), BeatmapBasicData>) })]
     public class CustomPreviewBeatmapLevelPreviewDurationPatch
     {
         public static void Prefix(float previewStartTime, float songDuration, ref float previewDuration)
