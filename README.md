@@ -2,7 +2,7 @@
 
 [![Build and Release](https://github.com/denpadokei/CustomMenuMusic/actions/workflows/build-and-release.yml/badge.svg)](https://github.com/denpadokei/CustomMenuMusic/actions/workflows/build-and-release.yml)
 
-メニュー画面の BGM を、手持ちの ogg ファイルに差し替える MOD です。上流は Snow1226/CustomMenuMusic (アーカイブ済み) で、現在はこのフォークで Beat Saber 1.39.0 向けにメンテナンスしています。
+メニュー画面の BGM を、手持ちの ogg ファイルに差し替える MOD です。上流は Snow1226/CustomMenuMusic (アーカイブ済み) で、現在はこのフォークで Beat Saber 1.47.0 向けにメンテナンスしています。
 
 ## 機能
 
@@ -19,14 +19,14 @@
 
 | 項目 | 内容 |
 | --- | --- |
-| Beat Saber | 1.39.0 |
-| 依存 MOD | BSIPA 4.3.5 / BS Utils 1.14.2 / BeatSaberMarkupLanguage 1.12.3 / SiraUtil 3.1.12 |
+| Beat Saber | 1.47.0 |
+| 依存 MOD | BSIPA 4.3.8 / BeatSaberMarkupLanguage 1.14.3 / SiraUtil 3.5.1 / SongCore 3.17.0 |
 
 ## インストール
 
-1. Beat Saber を 1.39.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
+1. Beat Saber を 1.47.0 に合わせる (BSManager などのバージョン管理ツールを推奨)
 2. BSIPA と上記の依存 MOD をインストールする
-3. [Releases](https://github.com/denpadokei/CustomMenuMusic/releases) から `Custom Menu Music-9.0.1-bs1.39.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
+3. [Releases](https://github.com/denpadokei/CustomMenuMusic/releases) から `Custom Menu Music-10.0.0-bs1.47.0.zip` をダウンロードし、`Plugins` フォルダをゲームフォルダへ上書きコピーする
 
 ## 使い方
 

@@ -3,7 +3,7 @@ name: Build and Release
 # リリース手順
 #   1. manifest の version / gameVersion を上げて既定ブランチへマージ
 #   2. X.X.X (manifest の version) のタグを手動作成して push
-#      (例: git tag 9.0.1 && git push origin 9.0.1)
+#      (例: git tag 10.0.0 && git push origin 10.0.0)
 #   3. タグ push でビルドが実行され、<ModName>-<version>-bs<GameVersion> という
 #      リリース名で成果物が添付される
 on:
@@ -78,11 +78,10 @@ jobs:
           game-version: ${{ steps.manifest.outputs.game-version }}
           additional-dependencies: |
             {
-              "BSIPA": "4.3.6",
-              "BSUtils": "1.14.2",
-              "BeatSaberMarkupLanguage": "1.12.3",
-              "SiraUtil": "3.1.12",
-              "SongCore": "3.14.15"
+              "BSIPA": "^4.3.8",
+              "BeatSaberMarkupLanguage": "^1.14.3",
+              "SiraUtil": "^3.5.1",
+              "SongCore": "^3.17.0"
             }
 
       - name: Build Release
